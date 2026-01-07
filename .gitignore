@@ -1,0 +1,10 @@
+# Ignore sensitive configuration files
+appsettings.json
+appsettings.Development.json
+
+# Ignore build output
+bin/
+obj/
+
+# Ignore Visual Studio cache
+.vs/
